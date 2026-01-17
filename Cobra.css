@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+}
+.title{
+    color: white;
+}
+.boxs{
+    border: 2px dashed white;
+    height: 600px;
+    width: 300px;
+}
+.main-box{
+    display: flex;
+}
+#box1{
+    position: absolute;
+    left: 100px;
+}
+#box2 {
+    position: absolute;
+    left: 500px;
+}
+#box3 {
+    position: absolute;
+    left: 900px;
+}
+.mini-title{
+    padding: 10px;
+    color: white;
+}
+button{
+    text-decoration: none;
+    border: 0cap;
+    border-radius: 10px;
+    height: 40px;
+    width: 120px;
+    background-color: white;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
